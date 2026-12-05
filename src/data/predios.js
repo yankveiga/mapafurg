@@ -22,11 +22,11 @@ export const predios = [
     lng: -52.16590916190858, 
     descricao: "Segunda a Sexta (exceto feriados):\n☀️ Almoço: 11h00 às 14h00\n🌙 Jantar: 18h00 às 21h00",
     cardapio: {
-      segunda: "Feriado",
-      terca: "Arroz, Arroz integral, Feijão preto, Moída refogada, Frango a milanesa, Hamburguer de Grão de bico, Omelete, Macarrão alho e óleo, Mix de folhas, Repolho c/ abacaxi, Abobrinha cozida, Banana",
-      quarta: "Arroz, Arroz integral, Feijão preto, Cubos suínos ao molho barbecue, Coxa sobrecoxa no fubá, Charuto de couve c/ PTS, Ovo mexido, Abóbora caramelada, Mix de folhas, Cenoura ralada c/ cheiro verde, Beterraba cozida, Salada de frutas",
-      quinta: "Arroz, Arroz integral, Lentilha, Kibe assado recheado com cenoura, Sassami ao molho de ervas finas, PTS ao molho vermelho, Ovo cozido, Mandioca cozida com alho, Mix de folhas, Beterraba ralada, Chuchu cozido, Melancia",
-      sexta: "Arroz, Arroz integral c/ linhaça, Feijão preto, Costela bovina assada, Frango a pizzaiolo, Pastel de legumes com cogumelos, Ovo poché, Jardineira de legumes, Mix de folhas, Salada de massa, Cenoura cozida, Banana"
+      segunda: "",
+      terca: "",
+      quarta: "",
+      quinta: "",
+      sexta: ""
     }
   },
   // Restaurante Universitário - CC - Requer atualização presencial semanal
@@ -37,13 +37,13 @@ export const predios = [
     lng: -52.166576, 
     descricao: "Segunda a Sexta:\n☕ Café: 07h15 às 09h00\n☀️ Almoço: 11h00 às 14h00\n🌙 Jantar: 18h00 às 21h00\n\nSábados, Domingos e Feriados:\n☕ Café: 08h30 às 09h45\n☀️ Almoço: 12h00 às 13h45\n🌙 Jantar: 18h30 às 20h00",
     cardapio: {
-      segunda: "Arroz Branco, Arroz Integral, Feijão Preto, Strogonoff de carne Bovina, Cubos de Frango a Xadrez, Strogonoff de PTS Graúda, Omelete, Batata Palha, Alface, Cenoura Cozida, Repolho misto, Laranja",
-      terca: "Arroz Branco, Arroz Integral, Feijão Preto, Pastel de Carne, Bife de Frango Grelhado, Bolinho de Lentilha, Ovo Cozido, Cenoura Sautê, Couve chinesa, Beterraba Cozida com maçã, Pepino com tomate e cebola, Maçã",
-      quarta: "Arroz Branco, Arroz Integral, Feijão Carioca, Carne de panela, Fricasse de Frango, Grão de bico acebolado, Ovo Pochê, Massa Espaguete ao Alho e Óleo, Mix de Folhas, Abobrinha cozida com milho, Salpicão, Melão",
-      quinta: "Arroz Branco, Arroz Integral com linhaça, Feijão Preto, Carré Suíno ao Molho Ferrugem, Cubos de Frango a Xadrez, Legumes salteados, Ovo Cozido, Batata Sautê, Alface, Soja em grãos refogada com tempero verde, Tabule, Banana",
-      sexta: "Arroz Branco, Arroz Integral, Feijão Preto, Bife bovino a moda da casa, Coxa com sobrecoxa assada, Cogumelo Acebolado, Ovos mexidos, Massa Penne ao molho branco, Couve chinesa, Beterraba cozida, Cenoura ralada, Melão",
-      sábado: "Arroz Branco, Arroz Integral, Feijão Carioca, Lasanha a bolonhesa, Peixe à Escabeche, Croquete de PTS, Omelete, Seleta de Legumes, Alface, Abobrinha cozida com milho, Salada Náutico, Laranja",
-      domingo: "Arroz Branco, Arroz Integral, Lentilha, Cubo suino assado ao molho madeira, Bife de Frango Grelhado, Hambúrguer de Grão de Bico, Ovo Cozido, Bolinho de cenoura, Mix de folhas, Salpicão, Beterraba ralada, Maçã"
+      segunda: "",
+      terca: "",
+      quarta: "",
+      quinta: "",
+      sexta: "",
+      sábado: "",
+      domingo: ""
     }
   },  
     
